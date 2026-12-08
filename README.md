@@ -143,5 +143,3 @@ Las nuevas tecnologías cambiaron la forma de aprender: un juego puede reforzar 
 - [x] **Paso 2 (versión final).** Menú, categorías y dificultad, banco de palabras en un archivo, tildes y Ñ, arriesgar la palabra completa, dibujo del ahorcado, instrucciones, jugar de nuevo y salir; código organizado en capas, con 30 pruebas automáticas y un video explicativo.
 
 Las decisiones de desarrollo y las fuentes consultadas están en [`docs/bitacora_de_desarrollo.md`](docs/bitacora_de_desarrollo.md).
-#   J U E G O _ A H O R C A D O _ V E R S I O N _ F I N A L  
- 
