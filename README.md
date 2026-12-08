@@ -132,14 +132,3 @@ La capa de lógica no imprime nada ni lee el teclado. Por eso se puede probar de
 Las nuevas tecnologías cambiaron la forma de aprender: un juego puede reforzar la ortografía y el vocabulario mientras entretiene. Este proyecto lleva esa idea a algo pequeño y accesible: funciona sin internet, en computadoras sencillas y en español, con tildes, Ñ y palabras de nuestro país. Al separar las reglas de la pantalla, la misma lógica podría llegar más adelante a una versión web o móvil sin reescribir el juego. Las pruebas automáticas y el código ordenado muestran además el lado responsable del desarrollo: un software que se puede comprobar, entender y mejorar.
 
 **Limitaciones:** es un juego de consola para una sola persona, el marcador se reinicia al cerrar el programa y el banco tiene 150 palabras (se amplía editando el JSON).
-
-## Video
-
-[`docs/video/explicacion_del_codigo.mp4`](docs/video/explicacion_del_codigo.mp4) (5:12, con narración) muestra el juego funcionando y explica el código parte por parte. El guion de la narración, con el tiempo en que aparece cada parte, está en [`docs/video/guion.md`](docs/video/guion.md).
-
-## Avance por pasos
-
-- [x] **Paso 1.** Repositorio y entorno; primera versión jugable con una lista fija de palabras; diagrama de flujo en RAPTOR.
-- [x] **Paso 2 (versión final).** Menú, categorías y dificultad, banco de palabras en un archivo, tildes y Ñ, arriesgar la palabra completa, dibujo del ahorcado, instrucciones, jugar de nuevo y salir; código organizado en capas, con 30 pruebas automáticas y un video explicativo.
-
-Las decisiones de desarrollo y las fuentes consultadas están en [`docs/bitacora_de_desarrollo.md`](docs/bitacora_de_desarrollo.md).
