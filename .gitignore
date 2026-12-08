@@ -1,0 +1,22 @@
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuración local de editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Copias de seguridad que crea RAPTOR al guardar (Ahorcado.rap.0, .1, ...)
+*.rap.[0-9]
+*.rap.backup

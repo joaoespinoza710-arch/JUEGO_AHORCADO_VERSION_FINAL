@@ -1,0 +1,47 @@
+{
+  "Animales": {
+    "Fácil": ["GATO", "PERRO", "PATO", "LORO", "VACA", "LEÓN", "RANA", "CERDO",
+              "MONO", "TIGRE"],
+    "Normal": ["CABALLO", "TORTUGA", "CONEJO", "DELFÍN", "JIRAFA", "PINGÜINO",
+               "ARDILLA", "BALLENA", "GALLINA", "ELEFANTE"],
+    "Difícil": ["COCODRILO", "MURCIÉLAGO", "HIPOPÓTAMO", "ORNITORRINCO",
+                "RINOCERONTE", "CAMALEÓN", "ESCARABAJO", "ARMADILLO",
+                "SALAMANDRA", "LUCIÉRNAGA"]
+  },
+  "Frutas": {
+    "Fácil": ["PERA", "UVA", "KIWI", "LIMÓN", "MANGO", "PIÑA", "COCO", "FRESA",
+              "MORA", "LIMA"],
+    "Normal": ["MANZANA", "NARANJA", "SANDÍA", "CEREZA", "PAPAYA", "DURAZNO",
+               "BANANO", "GUAYABA", "TORONJA", "CIRUELA"],
+    "Difícil": ["MARACUYÁ", "GUANÁBANA", "FRAMBUESA", "MANDARINA", "ARÁNDANO",
+                "NARANJILLA", "MELOCOTÓN", "CHIRIMOYA", "CARAMBOLA",
+                "PITAHAYA"]
+  },
+  "Países": {
+    "Fácil": ["PERÚ", "CHILE", "CUBA", "CHINA", "JAPÓN", "INDIA", "RUSIA",
+              "ITALIA", "ESPAÑA", "MÉXICO"],
+    "Normal": ["ECUADOR", "BRASIL", "CANADÁ", "ALEMANIA", "COLOMBIA",
+               "URUGUAY", "PARAGUAY", "BOLIVIA", "PANAMÁ", "FRANCIA"],
+    "Difícil": ["ARGENTINA", "VENEZUELA", "AUSTRALIA", "INGLATERRA",
+                "NICARAGUA", "GUATEMALA", "SUDÁFRICA", "MARRUECOS",
+                "DINAMARCA", "FILIPINAS"]
+  },
+  "Tecnología": {
+    "Fácil": ["RED", "NUBE", "CHIP", "DATOS", "ROBOT", "RATÓN", "DISCO",
+              "CABLE", "VIRUS", "PÍXEL"],
+    "Normal": ["INTERNET", "TECLADO", "PANTALLA", "CELULAR", "SOFTWARE",
+               "HARDWARE", "PYTHON", "GITHUB", "MONITOR", "ARCHIVO"],
+    "Difícil": ["ALGORITMO", "PROGRAMACIÓN", "COMPUTADORA", "CIBERSEGURIDAD",
+                "CONTRASEÑA", "APLICACIÓN", "PROCESADOR", "IMPRESORA",
+                "NAVEGADOR", "VIDEOJUEGO"]
+  },
+  "Ecuador": {
+    "Fácil": ["QUITO", "LOJA", "MANTA", "PUYO", "TENA", "MOTE", "CUY", "CACAO",
+              "MACAS", "BAÑOS"],
+    "Normal": ["CUENCA", "AMBATO", "IBARRA", "MACHALA", "RIOBAMBA", "CEVICHE",
+               "TULCÁN", "SALINAS", "FANESCA", "HORNADO"],
+    "Difícil": ["GUAYAQUIL", "GALÁPAGOS", "CHIMBORAZO", "COTOPAXI",
+                "PICHINCHA", "ESMERALDAS", "LATACUNGA", "PORTOVIEJO",
+                "ENCEBOLLADO", "AMAZONÍA"]
+  }
+}
